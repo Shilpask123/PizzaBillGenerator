@@ -66,12 +66,4 @@ Total Bill: 570
 
 ---
 
-## 👩‍💻 Author
-
-**Shilpa Kambale**  
-📍 *Bangalore, India*  
-💬 *"Passionate about Java development and continuous learning."*  
-
----
-
 ⭐ *If you liked this project, give it a star on GitHub!* ⭐
